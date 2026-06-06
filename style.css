@@ -1,0 +1,151 @@
+*{
+    margin: 0;
+    padding: 0;
+}
+.nav-container, .container{
+   display:flex; 
+    background-color:black;
+    text-align: left;
+    align-content: space-around;
+    color:white;
+     gap:70px;
+    justify-content: right;
+    padding:20px;
+    
+}
+a{
+    text-decoration: none;
+     color:white;
+     font-family: 'Times New Roman', Times, serif;
+     font-weight: bold;
+     display:inline-block;
+     margin:10px;
+     padding:10px;
+
+
+}
+
+.card, .gallery-item{
+    color:black;
+    background-color: white;
+    border:2px solid ;
+    border-radius:5px;
+    padding:10px;
+    }
+.gallery{
+   display:flex; 
+    background-color:black;
+    text-align: left;
+    align-content: space-around;
+    color:white;
+     gap:70px;
+    justify-content: center;
+    padding:20px;
+}
+.content{
+    display:flex; 
+    background-color:/*black;*/
+    text-align: left;
+    align-content: space-around;
+    color:white;
+     gap:70px;
+    justify-content: center;
+    padding:20px;
+    
+}
+.footer{
+    display:flex; 
+    background-color:black;
+    text-align: center;
+    align-content: space-around;
+    color:white;
+     gap:70px;
+    justify-content: center;
+    padding:20px;
+    
+}
+.hero{
+    display:block; 
+    background-color:black;
+    text-align: left;
+    align-content: space-around;
+    color:white;
+     gap:70px;
+    justify-content: center;
+    padding:20px;
+    border:2px solid blue;
+}
+#gon{
+    text-align: center;
+    font-weight: bold;
+}
+h1{
+    font-family: 'Times New Roman', Times, serif;
+    font-weight: bold;
+    color:white;
+    background-color: ;
+    text-align: center;
+    padding:20px;
+    margin:20px;
+}
+.section{
+    background-color: black;
+    padding:10px;
+    margin:10px;
+    -ms-flex-item-align: center;
+    color:azure;
+    text-align: center;
+
+}
+h2{
+    background-color: black;
+    text-align: center;
+}
+img{
+    border-radius: 50px;
+    float: top;
+    gap: 20px;
+    margin-left: 20px;
+    margin-bottom:20;
+    border:2px solid rgb(0, 255, 123);
+
+}
+.dot{
+    margin-top: 50px;
+    padding-top: 40px;
+    float:right;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: medium;
+}
+.herror{
+    display:block; 
+    background-color:whitesmoke;
+    text-align: left;
+    align-content: space-around;
+    color:green;
+     gap:90px;
+    justify-content: center;
+    padding:20px;
+    border:2px solid black;
+    max-width:100%;
+    min-height: fit-content;
+}
+.cont{
+    margin:10px;
+    display:flex;
+    background-color: black;
+    max-width: fit-content;
+    float:right;
+    cursor:pointer;
+
+}
+.aa{
+    display:block;
+}
+.hid{
+    display:none;
+
+}
+.cont:hover .hid{
+    display:block;
+}
